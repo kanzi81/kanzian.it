@@ -84,7 +84,7 @@ body.privat .gruss{font-size:14px;font-weight:600;letter-spacing:.1em;text-trans
 body.privat h1{font-size:clamp(38px,5.2vw,62px);line-height:1.05;max-width:16ch}
 body.privat .intro{font-size:clamp(18px,1.9vw,21px);color:var(--text-gedaempft);max-width:38ch;margin:28px 0 0}
 .blaetter{width:100%;height:auto;display:block}
-.foto{display:block;width:82%;height:auto;margin:0 auto;aspect-ratio:1/1;object-fit:cover;border-radius:22%;box-shadow:0 18px 40px -24px rgba(15,30,61,.45)}
+.portrait{display:block;width:112px;height:112px;object-fit:cover;border-radius:50%;margin:0 0 20px;box-shadow:0 0 0 4px #fff,0 0 0 6px var(--blattgruen-hell),0 14px 30px -18px rgba(15,30,61,.5)}
 .b-nacht{fill:var(--nachtblau)}
 .b-gruen{fill:var(--blattgruen)}
 .b-hell{fill:var(--blattgruen-hell)}
@@ -115,7 +115,6 @@ body.privat footer a{color:var(--text-gedaempft)}
 @media (max-width:820px){
   body.privat .hero{grid-template-columns:1fr;padding:24px 28px 64px}
   body.privat .hero-bild{max-width:260px}
-  body.privat .hero-bild .foto{width:100%;margin:0}
   body.privat .liste{grid-template-columns:1fr}
 }
 
