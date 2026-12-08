@@ -94,7 +94,7 @@ body.privat .intro{font-size:clamp(18px,1.9vw,21px);color:var(--text-gedaempft);
 
 body.privat .liste{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
 body.privat .liste li{display:flex;gap:24px;padding:28px 0;border-top:1px solid var(--linie)}
-body.privat .liste .nr{font-family:var(--display);font-weight:300;font-size:36px;line-height:1;color:var(--punkt);min-width:52px}
+body.privat .liste .nr{font-family:var(--display);font-weight:300;font-size:36px;line-height:1;color:var(--akzent);min-width:52px}
 body.privat .liste p{margin:0;color:var(--text-gedaempft)}
 
 body.privat .zitat{background:var(--flaeche);border-top:0}
