@@ -88,8 +88,8 @@ body.privat .intro{font-size:clamp(18px,1.9vw,21px);color:var(--text-gedaempft);
 .p-nacht{fill:var(--nachtblau)}
 .p-gross{fill:var(--punkt-hell)}
 .p-k{fill:#fff}
-.p1{transform-box:fill-box;transform-origin:50% 100%;animation:schweben 4s ease-in-out infinite}
-@keyframes schweben{0%,70%,100%{transform:translateY(0)}35%{transform:translateY(-18px)}}
+.p1{transform-box:fill-box;transform-origin:50% 50%;animation:schweben 6s ease-in-out infinite}
+@keyframes schweben{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){.p1{animation:none}}
 
 body.privat .liste{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
